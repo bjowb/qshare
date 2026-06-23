@@ -1,0 +1,21 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Local downloaded files
+downloads/
+
+# Documentation/Context
+context.md
+
+# Temporary screenshots created by clipboard pasting
+screenshot_*.png
+
+# Textual/system logs
+*.log
